@@ -1,16 +1,6 @@
 {
   "schema_version": 2,
-  "fixtures": {
-    "pilot/brand-mark": {
-      "path": "objects/sha256/0d/0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd.webp",
-      "sha256": "0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd",
-      "bytes": 1676,
-      "media_type": "image/webp",
-      "width": 180,
-      "height": 180,
-      "source": "https://github.com/UNLINEARITY/AI-Frontier/blob/ebb8d79d79f046c4994af343561162e7b1b8217f/assets/branding/apple-touch-icon.png"
-    }
-  },
+  "fixtures": {},
   "papers": {
     "1x:1x-world-model-technical-report@snapshot-2026-10-17": {
       "report_id": "1x:1x-world-model-technical-report",
@@ -9124,15 +9114,6 @@
       "media_type": "image/webp",
       "width": 1152,
       "height": 640,
-      "provider": "assets-01"
-    },
-    "0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd": {
-      "path": "objects/sha256/0d/0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd.webp",
-      "sha256": "0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd",
-      "bytes": 1676,
-      "media_type": "image/webp",
-      "width": 180,
-      "height": 180,
       "provider": "assets-01"
     },
     "0d20a91c1ad11092594810a3b592d07644313f7a674785866b06db3820d48d1a": {
