@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "pilot/brand-mark": {
+      "path": "objects/sha256/0d/0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd.webp",
+      "sha256": "0d1c502078a0dbd52a5fe5d141f55bc112ec011becd8c4fb490e8f16f8ac28bd",
+      "bytes": 1676,
+      "media_type": "image/webp",
+      "width": 180,
+      "height": 180,
+      "source": "https://github.com/UNLINEARITY/AI-Frontier/blob/ebb8d79d79f046c4994af343561162e7b1b8217f/assets/branding/apple-touch-icon.png"
+    }
+  }
+}
